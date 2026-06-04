@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 280px;
+      padding: 12px;
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      color: #cdd6f4;
+      background: #1e1e2e;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      color: #89b4fa;
+      font-weight: 600;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 6px;
+      background: #89b4fa;
+      color: #1e1e2e;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button:hover { background: #74c7ec; }
+    button:disabled { background: #585b70; color: #6c7086; cursor: default; }
+    .hint {
+      margin-top: 8px;
+      color: #6c7086;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .status { margin-top: 8px; font-size: 12px; }
+    .status.error { color: #f38ba8; }
+    .status.ok { color: #a6e3a1; }
+  </style>
+</head>
+<body>
+  <h2>Claude Tab Context</h2>
+  <button id="copy">Copy tab context</button>
+  <div class="hint">Copies tab group info as JSON. Paste into Claude Code to tell it which tabs to work with.</div>
+  <div id="status" class="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

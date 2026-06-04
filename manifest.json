@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Tab Context",
+  "version": "1.0.0",
+  "description": "Copy tab group info to clipboard so Claude Code knows which tabs to operate on",
+  "permissions": ["tabGroups", "tabs", "activeTab", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Copy tab context for Claude Code"
+  }
+}
